@@ -289,7 +289,8 @@ with center:
     # DESKRIPSI APLIKASI
 
     st.caption(
-       "Website ini hanya memproses URL yang ada di dataset PhiUSIIL. Tidak mencakup pemblokiran URL maupun deteksi secara realtime."
+        "Website ini hanya memproses URL yang ada di dataset PhiUSIIL. "
+        "Tidak mencakup pemblokiran URL maupun deteksi secara realtime."
     )
 
     # =================================================
@@ -350,7 +351,7 @@ with center:
 
             else:
 
-                st.code(r["url_dataset"], language=None)
+                # URL TIDAK DITAMPILKAN ULANG DI SINI
 
                 st.markdown("### Hasil Prediksi")
 
