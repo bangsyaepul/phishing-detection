@@ -424,8 +424,7 @@ with center:
     with tab2:
 
         st.write(
-            "Sampel acak dari **50 data uji** PhiUSIIL "
-            "(tidak dipakai saat melatih model)."
+            "50 sampel acak dari data uji."
         )
 
         if st.button(
